@@ -1,45 +1,74 @@
-![](https://readme-typing-svg.demolab.com/?lines=Marino+Linić;Developer,+musician,+photographer)
+<div align="center">
 
-I strive to acquire a comprehensive understanding of the web.
+![](https://readme-typing-svg.demolab.com/?lines=Marino+Linić&center=true)
 
 <p>
-You can visit my website at <strong><a href="http://linic.net">linic.net</a></strong> and have a look at my <strong><a href="https://linic.net/portfolio">portfolio</a></strong>.
-<img src="images/rings.svg" alt="animation" width="30"/>
+<a href="http://linic.net"><strong>linic.net</strong></a> · <a href="https://linic.net/portfolio"><strong>portfolio</strong></a>
 </p>
 
-These are the parts of my tech stack I use, learn, and love:
+<img src="images/rings.svg" alt="animation" width="30"/>
 
-| Languages | Libraries | Frameworks | Databases |
-| --------- | --------- | ---------- | --------- |
-| ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) | ![NextJS](https://camo.githubusercontent.com/a2ef46f4aec1799b4366d5dd9e4cc60c250b9a4a1e0a4cea21bae63660b63a25/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6e6578742e6a732d3030303030303f7374796c653d666f722d7468652d6261646765266c6f676f3d6e657874646f746a73266c6f676f436f6c6f723d7768697465) | ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) |
-| ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) | ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) | ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) | ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) |
-| ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) |  |  |  |
+</div>
 
-<!--
-|  |  |  |  |
--->
+<br>
 
-> Related: Git, CSS, Prisma, NextAuth 
+## Projects
 
-> Stuff I've worked with in the past: C++, Pillow (PIL)
+**linic.net**<br>
+[repo](https://github.com/MarinoLinic/linic.net) · [https://linic.net/](https://linic.net/)
 
-<sub>I have experience with Bash, Python OS signals & threading, and can easily work with Unix-like systems.</sub>
+**Impulse Note**<br>
+[repo](https://github.com/MarinoLinic/impulsenote) · [https://impulsenote.com/](https://impulsenote.com/)
 
-<hr>
+**Croatian Species**<br>
+[repo](https://github.com/MarinoLinic/croatian-species) · [https://speciesnames.com/](https://speciesnames.com/)
 
-![](https://raw.githubusercontent.com/MarinoLinic/MarinoLinic/main/generated/overview.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/MarinoLinic/MarinoLinic/main/generated/languages.svg#gh-dark-mode-only)
+**Matej App**<br>
+[repo](https://github.com/MarinoLinic/matej-app) · [https://matejeva-igrica.netlify.app/](https://matejeva-igrica.netlify.app/)
 
-<hr>
+**Gadgets**<br>
+[repo](https://github.com/MarinoLinic/gadgets) · [https://toys-and-gadgets.netlify.app/](https://toys-and-gadgets.netlify.app/)
 
+**Masaman**<br>
+[repo](https://github.com/MarinoLinic/masaman) · [https://marinolinic.github.io/masaman/](https://marinolinic.github.io/masaman/)
 
-Social media (work in progress):
+**Country Parameters**<br>
+[repo](https://github.com/MarinoLinic/country-data) · [https://country-parameters.netlify.app/](https://country-parameters.netlify.app/)
 
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC-TXTkze3ZC7WBtzg6Z99jg?style=social)](https://www.youtube.com/channel/UC-TXTkze3ZC7WBtzg6Z99jg) ‎ ‎ ‎ [![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UC-TXTkze3ZC7WBtzg6Z99jg?style=social)](https://www.youtube.com/channel/UC-TXTkze3ZC7WBtzg6Z99jg) ‎ ‎ ‎ [![Twitter Follow](https://img.shields.io/twitter/follow/MarinoLinic?style=social)](https://twitter.com/MarinoLinic)
+**Interview Prep**<br>
+[repo](https://github.com/MarinoLinic/interview-prep) · [https://interview-prep-ml.netlify.app/](https://interview-prep-ml.netlify.app/)
 
+**Chronica Omnium**<br>
+[repo](https://github.com/MarinoLinic/chronica-omnium) · [https://world-history-test.netlify.app/](https://world-history-test.netlify.app/)
+
+**Prevoditelj Narječja**<br>
+[repo](https://github.com/MarinoLinic/prevoditelj-narjecja) · [https://marinolinic.github.io/prevoditelj-narjecja/](https://marinolinic.github.io/prevoditelj-narjecja/)
+
+**Image Prompt Generator**<br>
+[repo](https://github.com/MarinoLinic/image-prompt-generator) · [https://simple-img-prompt-generator.netlify.app/](https://simple-img-prompt-generator.netlify.app/)
+
+<details>
+<summary><sub>Technologies I've used before AI</sub></summary>
+<br>
+
+**Languages:** JavaScript, TypeScript, Python
+
+**Frameworks:** Next.js, Tailwind CSS
+
+**Libraries:** React, Plotly
+
+**Databases:** MySQL, Firebase
+
+**Related:** Git, CSS, Prisma, NextAuth
+
+**Past experience:** C++, Pillow (PIL)
+
+<sub>Comfortable with Bash, Python OS signals & threading, and Unix-like systems.</sub>
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=gradient&customColorList=6,11&section=footer" width="100%"/>
+
+<div align="center">
 <h4><a href="https://linic.net/cv"><img src="images/download.svg" alt="animation" width="20"/> Click here</a> for my resume.</h4>
-
-<!--
-![My GitHub Activity](images/userstats.svg)
-[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=MarinoLinic&count_private=true)](https://github.com/MarinoLinic/github-readme-stats)
--->
+</div>
